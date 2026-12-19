@@ -3,7 +3,7 @@ import axios from 'axios';
 import { TypeAnimation } from 'react-type-animation';
 import './App.css'
 import { Loader2, Type } from "lucide-react";
-import { Bot } from "lucide-react";
+import { Send } from "lucide-react";
 
 function App() {
   const [prompt, setPrompt] = useState("");
@@ -73,8 +73,8 @@ function App() {
           placeholder="Ask the AI anything..."
           style={{ flex: 1, padding: "10px" }}
         />
-        <button type="submit" disabled={loading} style={{ padding: "10px 16px" }}>
-          {loading ? (<Loader2 className="h-4 w-4 loader-spin" />) : "Send"}
+        <button type="submit" disabled={loading}>
+          {loading ? (<Loader2 className="h-4 w-4 loader-spin" />) :(<Send size={18} />)}
         </button>
       </form>
 
