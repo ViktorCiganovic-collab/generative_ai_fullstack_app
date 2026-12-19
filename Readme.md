@@ -35,3 +35,6 @@ A full-stack web application for conversing with a generative LLM (AI) model, de
 * Markdown rendering for AI responses (lists, code blocks, bold text).
 * Message rollback in state if a request fails (preventing duplicate user entries on error).
 * A concise backend `system` prompt and `max_tokens` limit for shorter, faster replies.
+
+## Preview 
+<img src="./media/previewImg.png" alt="Generative AI application preview" width="700 />
