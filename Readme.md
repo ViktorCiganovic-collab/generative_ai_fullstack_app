@@ -37,4 +37,4 @@ A full-stack web application for conversing with a generative LLM (AI) model, de
 * A concise backend `system` prompt and `max_tokens` limit for shorter, faster replies.
 
 ## Preview 
-<img src="./media/previewImgDemo.png" alt="Generative AI application preview" width="700" />
+<img src="./media/previewImg.png" alt="Generative AI application preview" width="700" />
