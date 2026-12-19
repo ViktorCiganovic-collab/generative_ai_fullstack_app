@@ -92,7 +92,7 @@ function App() {
     return (
       <p key={index}>
         <strong style={{ color: "white", fontSize: "24px" }}>
-          {msg.role === 'user' ? 'Ti' : 'AI'}:{" "}
+          {msg.role === 'user' ? 'You' : 'AI'}:{" "}
         </strong>
         {isLastAi ? (
           <TypeAnimation
