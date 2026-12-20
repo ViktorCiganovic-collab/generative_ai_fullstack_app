@@ -3,7 +3,38 @@ import axios from 'axios';
 import { TypeAnimation } from 'react-type-animation';
 import './App.css'
 import { Loader2, Type } from "lucide-react";
+import { motion, AnimatePresence } from "framer-motion";
 import { Send } from "lucide-react";
+
+ function TypingIndicator() {
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 6 }}
+      animate={{ opacity: 1, y: 0 }}
+      exit={{ opacity: 0, y: -4 }}
+      transition={{ duration: 0.2 }}
+      style={{ display: 'flex', alignItems: 'center', gap: '8px', marginTop: '10px' }}
+    >
+      <strong style={{ color: 'white', fontSize: '24px' }}>AI:</strong>
+      <div style={{ display: 'flex', gap: '5px', padding: '6px 10px' }}>
+        {[0, 1, 2].map((i) => (
+          <motion.span
+            key={i}
+            style={{
+              width: 7,
+              height: 7,
+              borderRadius: '50%',
+              background: '#a78bfa',
+              display: 'inline-block',
+            }}
+            animate={{ y: [0, -5, 0], opacity: [0.4, 1, 0.4] }}
+            transition={{ duration: 0.65, repeat: Infinity, delay: i * 0.15 }}
+          />
+        ))}
+      </div>
+    </motion.div>
+  );
+}
 
 function App() {
   const [prompt, setPrompt] = useState("");
@@ -104,10 +135,14 @@ function App() {
           />
         ) : (
           <span className='ai-reply'>{msg.content}</span>
-        )}
+        )}        
       </p>
     );
   })}
+
+    <AnimatePresence>
+          {loading && <TypingIndicator key="typing" />}
+        </AnimatePresence>
     </div>
     </div>
   );

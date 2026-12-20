@@ -4,13 +4,39 @@ import axios from "axios";
 import dotenv from "dotenv";
 import path from "path";
 import { fileURLToPath } from "url";
+import fs from "fs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 dotenv.config({ path: path.join(__dirname, ".env") });
 
+const knowledge = JSON.parse(
+  fs.readFileSync(path.join(__dirname, "knowledge.json"), "utf-8")
+);
+
 const app = express();
 app.use(cors());          // Allows React (localhost:5173) to talk to this server
 app.use(express.json());  // Parses incoming JSON request bodies
+
+function findBestMatch(question, document) {
+
+const words = question.toLowerCase().split(/\W+/).filter(Boolean);
+let best = null; 
+
+for (let i = 0; i < document.length; i++) {
+
+const answerForQuestion = (document[i].text || "").toLowerCase();
+
+const score = words.filter((word) => answerForQuestion.includes(word)).length;
+
+if (!best || score > best.score) {
+  best = { answerForQuestion, score }
+}
+
+}
+
+return best && best.score > 0 ? best.answerForQuestion : null;
+
+};
 
 app.post("/api/ask", async (req, res) => {
   const { messages } = req.body;
@@ -25,13 +51,23 @@ app.post("/api/ask", async (req, res) => {
 
   //Send latest 6 messages from chathistory to AI model 
   const latestMessages = messages.slice(-6);
+  const lastUserMessage = latestMessages[latestMessages.length - 1]?.content || "";
+
+  const bestMatch = findBestMatch(lastUserMessage, knowledge);
+
+  const systemPrompt = bestMatch
+  ? `Use the following internal document as the primary source for the answer. If it only partially covers the question, you may supplement it carefully.\n\nDocument: ${bestMatch}`
+  : "You are a helpful assistant. Answer the user's question generally.";
 
   try {
    const response = await axios.post(
   "https://openrouter.ai/api/v1/chat/completions",
   {
-    model: "prime-intellect/intellect-4:free",
-    messages: latestMessages,
+    model: "z-ai/glm-5.3:free",
+    messages: [
+          { role: "system", content: systemPrompt },
+          ...latestMessages,
+        ],
   },
   {
     headers: {

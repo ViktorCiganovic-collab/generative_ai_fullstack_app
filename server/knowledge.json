@@ -1,0 +1,232 @@
+[
+  {
+    "id": "1",
+    "title": "Opening hours",
+    "text": "Our office is open Monday to Friday, from 08:00 to 16:00. We are closed on Saturdays, Sundays, and public holidays."
+  },
+  {
+    "id": "2",
+    "title": "When are you open?",
+    "text": "Our office is open Monday to Friday, from 08:00 to 16:00. We are closed on Saturdays, Sundays, and public holidays."
+  },
+  {
+    "id": "3",
+    "title": "Are you open on weekends or holidays?",
+    "text": "Our office is open Monday to Friday, from 08:00 to 16:00. We are closed on Saturdays, Sundays, and public holidays."
+  },
+  {
+    "id": "4",
+    "title": "What are your business hours?",
+    "text": "Our office is open Monday to Friday, from 08:00 to 16:00. We are closed on Saturdays, Sundays, and public holidays."
+  },
+  {
+    "id": "5",
+    "title": "Refund policy",
+    "text": "Refunds are possible within 14 days of purchase with a receipt and undamaged original packaging. The money is returned using the same payment method."
+  },
+  {
+    "id": "6",
+    "title": "How can I return an item and get my money back?",
+    "text": "Refunds are possible within 14 days of purchase with a receipt and undamaged original packaging. The money is returned using the same payment method."
+  },
+  {
+    "id": "7",
+    "title": "How many days do I have to ask for a refund?",
+    "text": "Refunds are possible within 14 days of purchase with a receipt and undamaged original packaging. The money is returned using the same payment method."
+  },
+  {
+    "id": "8",
+    "title": "How will I receive my refund?",
+    "text": "Refunds are possible within 14 days of purchase with a receipt and undamaged original packaging. The money is returned using the same payment method."
+  },
+  {
+    "id": "9",
+    "title": "Do I need the original box and receipt for a return?",
+    "text": "Refunds are possible within 14 days of purchase with a receipt and undamaged original packaging. The money is returned using the same payment method."
+  },
+  {
+    "id": "10",
+    "title": "Shipping and delivery",
+    "text": "Delivery takes 2 to 4 business days nationwide. Shipping costs 5 EUR, and it is free for all orders over 50 EUR."
+  },
+  {
+    "id": "11",
+    "title": "How long does delivery take?",
+    "text": "Delivery takes 2 to 4 business days nationwide. Shipping costs 5 EUR, and it is free for all orders over 50 EUR."
+  },
+  {
+    "id": "12",
+    "title": "How much does shipping cost?",
+    "text": "Delivery takes 2 to 4 business days nationwide. Shipping costs 5 EUR, and it is free for all orders over 50 EUR."
+  },
+  {
+    "id": "13",
+    "title": "How can I get free shipping?",
+    "text": "Delivery takes 2 to 4 business days nationwide. Shipping costs 5 EUR, and it is free for all orders over 50 EUR."
+  },
+  {
+    "id": "14",
+    "title": "Do you deliver nationwide?",
+    "text": "Delivery takes 2 to 4 business days nationwide. Shipping costs 5 EUR, and it is free for all orders over 50 EUR."
+  },
+  {
+    "id": "15",
+    "title": "Payment methods",
+    "text": "You can pay by credit/debit card (Visa, MasterCard), cash on delivery to the courier, or bank transfer."
+  },
+  {
+    "id": "16",
+    "title": "How can I pay for my order?",
+    "text": "You can pay by credit/debit card (Visa, MasterCard), cash on delivery to the courier, or bank transfer."
+  },
+  {
+    "id": "17",
+    "title": "Can I pay cash on delivery?",
+    "text": "You can pay by credit/debit card (Visa, MasterCard), cash on delivery to the courier, or bank transfer."
+  },
+  {
+    "id": "18",
+    "title": "Which credit or debit cards do you accept?",
+    "text": "You can pay by credit/debit card (Visa, MasterCard), cash on delivery to the courier, or bank transfer."
+  },
+  {
+    "id": "19",
+    "title": "Is bank transfer available as a payment option?",
+    "text": "You can pay by credit/debit card (Visa, MasterCard), cash on delivery to the courier, or bank transfer."
+  },
+  {
+    "id": "20",
+    "title": "Warranty",
+    "text": "All our devices come with a 2-year legal warranty from the date of purchase. A receipt or warranty card is required to claim it."
+  },
+  {
+    "id": "21",
+    "title": "How long is the warranty on your devices?",
+    "text": "All our devices come with a 2-year legal warranty from the date of purchase. A receipt or warranty card is required to claim it."
+  },
+  {
+    "id": "22",
+    "title": "What do I need to claim a warranty?",
+    "text": "All our devices come with a 2-year legal warranty from the date of purchase. A receipt or warranty card is required to claim it."
+  },
+  {
+    "id": "23",
+    "title": "My device broke, is it covered by warranty?",
+    "text": "All our devices come with a 2-year legal warranty from the date of purchase. A receipt or warranty card is required to claim it."
+  },
+  {
+    "id": "24",
+    "title": "Customer support",
+    "text": "You can contact customer support via email at support@example.com or by phone at +1 555 123 4567 during business hours."
+  },
+  {
+    "id": "25",
+    "title": "How can I contact you?",
+    "text": "You can contact customer support via email at support@example.com or by phone at +1 555 123 4567 during business hours."
+  },
+  {
+    "id": "26",
+    "title": "What is your customer service phone number and email?",
+    "text": "You can contact customer support via email at support@example.com or by phone at +1 555 123 4567 during business hours."
+  },
+  {
+    "id": "27",
+    "title": "I need help with an issue, who do I talk to?",
+    "text": "You can contact customer support via email at support@example.com or by phone at +1 555 123 4567 during business hours."
+  },
+  {
+    "id": "28",
+    "title": "Order cancellation",
+    "text": "You can cancel or modify your order before it is handed over to the courier by emailing or calling our customer support."
+  },
+  {
+    "id": "29",
+    "title": "Can I cancel my order?",
+    "text": "You can cancel or modify your order before it is handed over to the courier by emailing or calling our customer support."
+  },
+  {
+    "id": "30",
+    "title": "How do I change or modify an order I just placed?",
+    "text": "You can cancel or modify your order before it is handed over to the courier by emailing or calling our customer support."
+  },
+  {
+    "id": "31",
+    "title": "Until when can I cancel my purchase?",
+    "text": "You can cancel or modify your order before it is handed over to the courier by emailing or calling our customer support."
+  },
+  {
+    "id": "32",
+    "title": "Address and store pickup",
+    "text": "Our store is located at 12 Main Street. In-store pickup is available every business day from 09:00 to 15:30 after you receive an email confirmation."
+  },
+  {
+    "id": "33",
+    "title": "Where is your store located?",
+    "text": "Our store is located at 12 Main Street. In-store pickup is available every business day from 09:00 to 15:30 after you receive an email confirmation."
+  },
+  {
+    "id": "34",
+    "title": "Can I pick up my order in person?",
+    "text": "Our store is located at 12 Main Street. In-store pickup is available every business day from 09:00 to 15:30 after you receive an email confirmation."
+  },
+  {
+    "id": "35",
+    "title": "When can I come to the store to collect my package?",
+    "text": "Our store is located at 12 Main Street. In-store pickup is available every business day from 09:00 to 15:30 after you receive an email confirmation."
+  },
+  {
+    "id": "36",
+    "title": "Product exchange",
+    "text": "Exchanging a product for another size or model is possible within 14 days of receiving the package. Return shipping costs are paid by the customer, unless the error is on our side."
+  },
+  {
+    "id": "37",
+    "title": "Can I exchange an item for a different size or model?",
+    "text": "Exchanging a product for another size or model is possible within 14 days of receiving the package. Return shipping costs are paid by the customer, unless the error is on our side."
+  },
+  {
+    "id": "38",
+    "title": "Who pays for shipping when exchanging a product?",
+    "text": "Exchanging a product for another size or model is possible within 14 days of receiving the package. Return shipping costs are paid by the customer, unless the error is on our side."
+  },
+  {
+    "id": "39",
+    "title": "What if you sent me the wrong item?",
+    "text": "Exchanging a product for another size or model is possible within 14 days of receiving the package. Return shipping costs are paid by the customer, unless the error is on our side."
+  },
+  {
+    "id": "40",
+    "title": "Order tracking",
+    "text": "Once your package is handed over to the courier, you will receive a tracking number via email so you can check the delivery status at any time."
+  },
+  {
+    "id": "41",
+    "title": "How can I track my package?",
+    "text": "Once your package is handed over to the courier, you will receive a tracking number via email so you can check the delivery status at any time."
+  },
+  {
+    "id": "42",
+    "title": "Where is my order right now?",
+    "text": "Once your package is handed over to the courier, you will receive a tracking number via email so you can check the delivery status at any time."
+  },
+  {
+    "id": "43",
+    "title": "When will I get my tracking number?",
+    "text": "Once your package is handed over to the courier, you will receive a tracking number via email so you can check the delivery status at any time."
+  },
+  {
+    "id": "44",
+    "title": "Discounts and promotions",
+    "text": "You get a 10% discount on your first order when you sign up for our newsletter. Enter the discount code in the cart before checkout."
+  },
+  {
+    "id": "45",
+    "title": "Do you have any discount codes or promo offers?",
+    "text": "You get a 10% discount on your first order when you sign up for our newsletter. Enter the discount code in the cart before checkout."
+  },
+  {
+    "id": "46",
+    "title": "How do I get a 10% welcome discount?",
+    "text": "You get a 10% discount on your first order when you sign up for our newsletter. Enter the discount code in the cart before checkout."
+    }
+]
