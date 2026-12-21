@@ -2,7 +2,7 @@ import { useState } from 'react'
 import axios from 'axios';
 import { TypeAnimation } from 'react-type-animation';
 import './App.css'
-import { Loader2, Type } from "lucide-react";
+import { Loader2, Type, Square, CircleStop } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Send } from "lucide-react";
 
@@ -41,10 +41,17 @@ function App() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [messages, setMessages] = useState([]);
+  const [isStopped, setIsStopped] = useState(false);
+
+  function handleStop() {  
+  setIsStopped(true);
+  setLoading(false);
+}
   
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (!prompt.trim()) return;
+    setIsStopped(false);
 
     const userMessage = {role: 'user', content: prompt};
     const updatedMessages = [...messages, userMessage];
@@ -105,8 +112,9 @@ function App() {
           style={{ flex: 1, padding: "10px" }}
         />
         <button type="submit" disabled={loading}>
-          {loading ? (<Loader2 className="h-4 w-4 loader-spin" />) :(<Send size={18} />)}
+          {loading ? (<Loader2 className="h-4 w-4 loader-spin" />) : (<Send size={18} />)}
         </button>
+        {loading && (<button className='stop-button' onClick={handleStop}><Square size={18} /></button>)}
       </form>
 
       {error && (
@@ -125,7 +133,9 @@ function App() {
         <strong style={{ color: "white", fontSize: "24px" }}>
           {msg.role === 'user' ? 'You' : 'AI'}:{" "}
         </strong>
-        {isLastAi ? (
+        {isLastAi && isStopped ? (<span className="ai-reply" style={{ color: "#FF9500" }}>
+        You stopped the response.
+      </span>) : isLastAi ? (          
           <TypeAnimation
             key={msg.content}
             sequence={[msg.content]}
@@ -141,7 +151,7 @@ function App() {
   })}
 
     <AnimatePresence>
-          {loading && <TypingIndicator key="typing" />}
+          {loading && !isStopped && <TypingIndicator key="typing" />}
         </AnimatePresence>
     </div>
     </div>

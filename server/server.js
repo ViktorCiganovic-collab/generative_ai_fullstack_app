@@ -5,6 +5,7 @@ import dotenv from "dotenv";
 import path from "path";
 import { fileURLToPath } from "url";
 import fs from "fs";
+import { Models } from "openai/resources/models.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 dotenv.config({ path: path.join(__dirname, ".env") });
@@ -49,15 +50,22 @@ app.post("/api/ask", async (req, res) => {
     return res.status(400).json({ error: "Prompt is required" });
   }
 
-  //Send latest 6 messages from chathistory to AI model 
-  const latestMessages = messages.slice(-6);
+  //Send latest 10 messages from chathistory to AI model 
+  const latestMessages = messages.slice(-10);
   const lastUserMessage = latestMessages[latestMessages.length - 1]?.content || "";
-
+  
   const bestMatch = findBestMatch(lastUserMessage, knowledge);
 
   const systemPrompt = bestMatch
   ? `Use the following internal document as the primary source for the answer. If it only partially covers the question, you may supplement it carefully.\n\nDocument: ${bestMatch}`
   : "You are a helpful assistant. Answer the user's question generally.";
+
+  const MODELS = [
+  "openrouter/free",
+  "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "google/gemma-4-31b-it:free",
+  "nvidia/nemotron-3.5-super-vl:free",
+];
 
   try {
    const response = await axios.post(
@@ -76,11 +84,42 @@ app.post("/api/ask", async (req, res) => {
     },
   }
 );
+    
 
     const reply = response.data.choices[0].message.content;
     res.json({ reply });
   } catch (error) {
     const status = error.response?.status || 500;
+
+    if (status === 429 || status === 503 || status === 502) {
+      
+      for (const model of MODELS) {
+        try {
+          const response = await axios.post(
+            "https://openrouter.ai/api/v1/chat/completions",
+            {
+              model,
+               messages: [
+          { role: "system", content: systemPrompt },
+          ...latestMessages,
+        ],
+            },
+            { headers: {
+      Authorization: `Bearer ${process.env.OPENROUTER_API_KEY}`,
+      "Content-Type": "application/json",
+    }, }
+          );
+
+          const reply = response.data.choices[0].message.content;
+          return res.json({ reply });
+        } catch (fallbackError) {
+          status = fallbackError.response?.status || status;
+          console.error(`Fallback error (${model}):`, fallbackError.response?.data || fallbackError.message);
+        }
+
+      }
+    }
+
     console.error("AI API error:", error.response?.data || error.message);
     res.status(status).json({ error: "Failed to get response from AI" });
   }

@@ -60,3 +60,6 @@ z-index: 999 !important;
 .inputField input {
 z-index: 999 !important;
 }
+
+.stop-button {
+background: linear-gradient(135deg, #FF3B30 0%, #FF9500 100%);}

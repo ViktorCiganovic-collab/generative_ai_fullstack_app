@@ -228,5 +228,125 @@
     "id": "46",
     "title": "How do I get a 10% welcome discount?",
     "text": "You get a 10% discount on your first order when you sign up for our newsletter. Enter the discount code in the cart before checkout."
-    }
+    },
+    {
+"id": "48",
+"title": "Can I call someone about my order?",
+"text": "You can contact customer support via email at support@example.com or by phone at +1 555 123 4567 during business hours."
+},
+{
+"id": "49",
+"title": "What is your support email and phone?",
+"text": "You can contact customer support via email at support@example.com or by phone at +1 555 123 4567 during business hours."
+},
+{
+"id": "50",
+"title": "How do I reach customer service by phone?",
+"text": "You can contact customer support via email at support@example.com or by phone at +1 555 123 4567 during business hours."
+},
+{
+"id": "51",
+"title": "What are your hours on Monday?",
+"text": "Our office is open Monday to Friday, from 08:00 to 16:00. We are closed on Saturdays, Sundays, and public holidays."
+},
+{
+"id": "52",
+"title": "Are you open on Sunday?",
+"text": "Our office is open Monday to Friday, from 08:00 to 16:00. We are closed on Saturdays, Sundays, and public holidays."
+},
+{
+"id": "53",
+"title": "What time do you close?",
+"text": "Our office is open Monday to Friday, from 08:00 to 16:00. We are closed on Saturdays, Sundays, and public holidays."
+},
+{
+"id": "54",
+"title": "Can I get a full refund?",
+"text": "Refunds are possible within 14 days of purchase with a receipt and undamaged original packaging. The money is returned using the same payment method."
+},
+{
+"id": "55",
+"title": "What is the return deadline?",
+"text": "Refunds are possible within 14 days of purchase with a receipt and undamaged original packaging. The money is returned using the same payment method."
+},
+{
+"id": "56",
+"title": "How much is delivery?",
+"text": "Delivery takes 2 to 4 business days nationwide. Shipping costs 5 EUR, and it is free for all orders over 50 EUR."
+},
+{
+"id": "57",
+"title": "When is shipping free?",
+"text": "Delivery takes 2 to 4 business days nationwide. Shipping costs 5 EUR, and it is free for all orders over 50 EUR."
+},
+{
+"id": "58",
+"title": "Do you accept Visa or MasterCard?",
+"text": "You can pay by credit/debit card (Visa, MasterCard), cash on delivery to the courier, or bank transfer."
+},
+{
+"id": "59",
+"title": "Can I pay when the courier arrives?",
+"text": "You can pay by credit/debit card (Visa, MasterCard), cash on delivery to the courier, or bank transfer."
+},
+{
+"id": "60",
+"title": "Is there a warranty on products?",
+"text": "All our devices come with a 2-year legal warranty from the date of purchase. A receipt or warranty card is required to claim it."
+},
+{
+"id": "61",
+"title": "Can I edit my order after placing it?",
+"text": "You can cancel or modify your order before it is handed over to the courier by emailing or calling our customer support."
+},
+{
+"id": "62",
+"title": "Where can I pick up in person?",
+"text": "Our store is located at 12 Main Street. In-store pickup is available every business day from 09:00 to 15:30 after you receive an email confirmation."
+},
+{
+"id": "63",
+"title": "Can I swap for another size?",
+"text": "Exchanging a product for another size or model is possible within 14 days of receiving the package. Return shipping costs are paid by the customer, unless the error is on our side."
+},
+{
+"id": "64",
+"title": "Where do I check my delivery status?",
+"text": "Once your package is handed over to the courier, you will receive a tracking number via email so you can check the delivery status at any time."
+},
+{
+"id": "65",
+"title": "How do I get a discount on my first order?",
+"text": "You get a 10% discount on your first order when you sign up for our newsletter. Enter the discount code in the cart before checkout."
+},
+{
+    "id": "66",
+    "title": "Track order via email link",
+    "text": "You can track your order by clicking the direct tracking URL included in your dispatch confirmation email."
+  },
+  {
+    "id": "67",
+    "title": "Track order in account dashboard",
+    "text": "Sign in to your account, open the Orders section, and select your order to view live carrier milestones."
+  },
+  {
+    "id": "68",
+    "title": "Track order by SMS or carrier code",
+    "text": "Enter the tracking code from your SMS notification on the courier's website to track your order without logging in."
+  },
+  {
+    "id": "69",
+    "title": "Current active discounts",
+    "text": "Active discounts are listed directly on our promotions page and applied automatically at checkout whenever a qualifying campaign is running."
+  },
+  {
+    "id": "70",
+    "title": "Promo codes and seasonal discounts",
+    "text": "If you have a valid promo code, enter it during checkout to check eligibility; some seasonal discounts cannot be stacked with bundle pricing."
+  },
+  {
+    "id": "71",
+    "title": "No active discounts or alerts",
+    "text": "If no discounts are currently active on your items, you can subscribe to our newsletter or check back during major sales to catch upcoming discounts."
+  }
 ]
